@@ -17,7 +17,7 @@
     },
   ],
   "files": [
-    { "kind": "folder", "path": "SDUIPlaygraund", "target-membership": [ "SDUIPlaygraund" ] },
+    { "kind": "folder", "path": "SDUIPlayground", "target-membership": [ "SDUIPlaygraund" ] },
     {
       "kind": "group",
       "name": "Products",
