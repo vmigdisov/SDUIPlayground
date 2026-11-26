@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "mushrooms",
+  "title": "List of mushrooms",
+  "items": [
+    {
+      "type": "cell",
+      "id": "porcini",
+      "kind": "mushroom",
+      "data": {
+        "name": "Porcini",
+        "imageURL": "https://example.com/images/porcini.jpg"
+      },
+      "action": { "type": "navigate", "screen": "mushroom-porcini" }
+    },
+    {
+      "type": "cell",
+      "id": "chanterelle",
+      "kind": "mushroom",
+      "data": {
+        "name": "Chanterelle",
+        "imageURL": "https://example.com/images/chanterelle.jpg"
+      },
+      "action": { "type": "navigate", "screen": "mushroom-chanterelle" }
+    },
+    {
+      "type": "cell",
+      "id": "fly-agaric",
+      "kind": "mushroom",
+      "data": {
+        "name": "Fly agaric",
+        "imageURL": "https://example.com/images/fly-agaric.jpg"
+      }
+    }
+  ]
+}
