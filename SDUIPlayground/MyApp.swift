@@ -1,9 +1,11 @@
 import SwiftUI
 
 @main struct MyApp: App {
+    let mainViewModel = AppAssembler.production.makeMainViewModel()
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ContentView(viewModel: mainViewModel)
         }
     }
 }
